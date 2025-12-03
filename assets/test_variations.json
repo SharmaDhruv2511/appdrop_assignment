@@ -1,0 +1,85 @@
+{
+    "page": {
+        "components": [
+            {
+                "type": "text",
+                "value": "Testing Different Heights",
+                "size": 22,
+                "weight": "bold",
+                "align": "center",
+                "padding": 16
+            },
+            {
+                "type": "banner",
+                "image": "https://images.unsplash.com/photo-1557683316-973673baf926?w=800",
+                "height": 150,
+                "padding": 16,
+                "radius": 8
+            },
+            {
+                "type": "banner",
+                "image": "https://images.unsplash.com/photo-1557683316-973673baf926?w=800",
+                "height": 250,
+                "padding": 16,
+                "radius": 16
+            },
+            {
+                "type": "text",
+                "value": "Testing Different Grid Columns",
+                "size": 22,
+                "weight": "bold",
+                "align": "center",
+                "padding": 16
+            },
+            {
+                "type": "grid",
+                "images": [
+                    "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+                    "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+                    "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400"
+                ],
+                "columns": 3,
+                "spacing": 8,
+                "padding": 16
+            },
+            {
+                "type": "grid",
+                "images": [
+                    "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+                    "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400",
+                    "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400",
+                    "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400"
+                ],
+                "columns": 2,
+                "spacing": 12,
+                "padding": 16
+            },
+            {
+                "type": "text",
+                "value": "Testing Carousel AutoPlay",
+                "size": 22,
+                "weight": "bold",
+                "align": "center",
+                "padding": 16
+            },
+            {
+                "type": "carousel",
+                "images": [
+                    "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800",
+                    "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+                ],
+                "height": 200,
+                "autoPlay": false,
+                "padding": 12
+            },
+            {
+                "type": "text",
+                "value": "This carousel has autoPlay disabled - swipe manually",
+                "size": 14,
+                "weight": "normal",
+                "align": "center",
+                "padding": 8
+            }
+        ]
+    }
+}
