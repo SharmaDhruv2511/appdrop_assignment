@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'blocs/page/page_bloc.dart';
 import 'blocs/page/page_event.dart';
+import 'blocs/cart/cart_bloc.dart';
 import 'screens/dynamic_page_screen.dart';
 
 void main() {
@@ -39,8 +40,15 @@ class WidgetRenderingEngineApp extends StatelessWidget {
           ),
         ),
       ),
-      home: BlocProvider(
-        create: (context) => PageBloc()..add(LoadPageData()),
+      home: MultiBlocProvider(
+        providers: [
+          BlocProvider(
+            create: (context) => PageBloc()..add(LoadPageData()),
+          ),
+          BlocProvider(
+            create: (context) => CartBloc(),
+          ),
+        ],
         child: const DynamicPageScreen(),
       ),
     );

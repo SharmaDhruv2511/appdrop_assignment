@@ -5,11 +5,13 @@ import '../models/carousel_component.dart';
 import '../models/grid_component.dart';
 import '../models/video_component.dart';
 import '../models/text_component.dart';
+import '../models/product_grid_component.dart';
 import '../widgets/banner_widget.dart';
 import '../widgets/carousel_widget.dart';
 import '../widgets/grid_widget.dart';
 import '../widgets/video_widget.dart';
 import '../widgets/text_widget.dart';
+import '../widgets/product_grid_widget.dart';
 
 /// Factory class that maps component types to their corresponding widgets
 /// Uses the factory pattern to dynamically create widgets based on component type
@@ -27,6 +29,8 @@ class ComponentFactory {
       return VideoWidget(component: component);
     } else if (component is TextComponent) {
       return TextBlockWidget(component: component);
+    } else if (component is ProductGridComponent) {
+      return ProductGridWidget(component: component);
     } else {
       return _buildErrorWidget(component.type);
     }
